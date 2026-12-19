@@ -16,7 +16,7 @@ Builds are under [Releases](../../releases). They are **unofficial and untested*
 
 ```bash
 git clone https://github.com/Sype0/lineage_topaz_builds
-lineage_topaz_builds/scripts/build.sh ~/lineage
+bash lineage_topaz_builds/scripts/build.sh ~/lineage
 ```
 
 The source is fetched with `--depth=1` (about 135 GB during the build). The 2026-12-18 build took about 4.5 hours on a Ryzen 7 3700X with HDDs.
